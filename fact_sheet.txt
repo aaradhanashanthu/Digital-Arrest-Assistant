@@ -1,0 +1,10 @@
+ID | FACT | SOURCE
+A1 | Chakshu lets citizens report suspected fraud communications received by call, SMS or WhatsApp. | https://sancharsaathi.gov.in/Home/index.jsp
+A2 | Suspected fraud includes people pretending to be Police, CBI, Customs, Aadhaar, RBI, DoT/TRAI or government officials. | https://sancharsaathi.gov.in/Home/index.jsp
+A3 | You can report a voice call, SMS, WhatsApp message or WhatsApp call if the sender's mobile or landline number is visible. | https://sancharsaathi.gov.in/Home/index.jsp
+A4 | To report on Chakshu: go to Citizen Centric Services, click Chakshu, select the medium and category, give the details (screenshot optional), verify your mobile number with OTP, enter your name and submit. | https://sancharsaathi.gov.in/sfc/
+A5 | After verification, DoT may act against the sender, such as reverification, disconnection or police complaints/FIRs, but DoT does not promise action on every report. | https://sancharsaathi.gov.in/Home/index.jsp
+A6 | DoT keeps the details of the citizen who reports confidential. | https://sancharsaathi.gov.in/Home/index.jsp
+A7 | Chakshu is not for reporting financial fraud. If you have already lost money or are a victim of cyber-crime, report at helpline 1930 or https://www.cybercrime.gov.in. | https://sancharsaathi.gov.in/Home/index.jsp
+B1 | Any victim of financial cyber fraud can dial helpline number 1930. | https://cybercrime.gov.in
+B2 | You can file a complaint online on cybercrime.gov.in using "Register a Complaint", which has options for Cyber Crime Related Complaint and Women & Children Related Cybercrime. | https://cybercrime.gov.in
